@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - The Mystery Corner</title>
+    <link rel="stylesheet" href="bookstore_style.css">
+    <script src="bookstore.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="welcome.html" class="logo-section">
+                <img src="bookimages/logo.png" alt="The Mystery Corner Logo" width="50" height="50" class="logo-image">
+                <div class="logo-text">The Mystery Corner</div>
+            </a>
+            
+            <div class="search-section">
+                <div class="categories-dropdown">
+                    <button>📚 Categories ▼</button>
+                    <div class="dropdown-content">
+                        <a href="#mystery">Mystery</a>
+                        <a href="#thriller">Thriller</a>
+                        <a href="#crime">Crime Fiction</a>
+                        <a href="#bestsellers">Best Sellers</a>
+                        <a href="#new">New Releases</a>
+                    </div>
+                </div>
+                
+                <div class="search-box">
+                    <label for="search-input" class="sr-only">Search books</label>
+                    <input type="text" id="search-input" placeholder="Search mysteries...">
+                    <button type="submit" aria-label="Search">🔍</button>
+                </div>
+            </div>
+            
+            <div class="user-controls">
+                <div class="account-dropdown">
+                    <button aria-label="Account options">👤 Account ▼</button>
+                    <div class="dropdown-content">
+                        <a href="#login">Login</a>
+                        <a href="create.html">Create Account</a>
+                    </div>
+                </div>
+                <button aria-label="Shopping cart with 3 items">🛒 <span>3</span></button>
+            </div>
+        </header>
+
+        <main>
+            <section class="create-account-section">
+                <h1>Create Your Account</h1>
+                <p>Join The Mystery Corner community and start your journey into the world of mysteries!</p>
+                
+                <form class="create-account-form" id="createAccountForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="address">Address *</label>
+                        <textarea id="address" name="address" rows="3" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="birthdate">Date of Birth *</label>
+                        <input type="date" id="birthdate" name="birthdate" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="password">Password *</label>
+                            <input type="password" id="password" name="password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password *</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword" required>
+                        </div>
+                    </div>
+                    
+                    <div id="validation-message" class="validation-message" style="display: none;"></div>
+                    
+                    <button type="submit" class="create-account-btn">Create Account</button>
+                </form>
+                
+                <p class="login-link">Already have an account? <a href="#login">Sign in here</a></p>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-left">© 2026 The Mystery Corner. All rights reserved.</div>
+            <div class="footer-center">
+                <a href="#contact">Contact</a>
+                <a href="#directions">Directions</a>
+            </div>
+            <div class="social-media">
+                <a href="#facebook">📘</a>
+                <a href="#twitter">🐦</a>
+                <a href="#instagram">📷</a>
+                <a href="#goodreads">📖</a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
